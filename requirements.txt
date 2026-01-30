@@ -1,0 +1,34 @@
+# Core
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# AI/ML
+openai
+langchain
+langchain-community
+langchain-openai
+
+# Vector Database
+qdrant-client
+
+# Document Loaders
+pypdf
+pdfplumber
+python-docx
+openpyxl
+python-pptx
+beautifulsoup4
+lxml
+
+# OCR Support (optional)
+# Uncomment if you need OCR for scanned PDFs/images
+pytesseract
+pdf2image
+
+# Image Processing
+pillow
+
+# Utilities
+python-multipart
